@@ -34,6 +34,6 @@
 ### Thus, To prototype the given part model design in 3D Printer.
 
 ## Name: Srivarshsn S
-## Register Number:26019617
+## Register Number:26002466
 # RESULT:
 ## Thus a prototype of the given part model is developed using 3D Printer.
